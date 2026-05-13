@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412293099676",
+    "project_id": "matrica-book-app",
+    "storage_bucket": "matrica-book-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412293099676:android:7de9dbd88b5eafc06bfd59",
+        "android_client_info": {
+          "package_name": "com.example.matrica_book_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSu5OrS_8YmAQq7UyN3ixxXKQxDjIwbco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
